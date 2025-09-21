@@ -1,0 +1,74 @@
+[
+  {
+    "input": "Where is my order?",
+    "response": "To check your order status, please provide your order number. You can find it in your confirmation email."
+  },
+  {
+    "input": "I want to track my package.",
+    "response": "To check your order status, please provide your order number. You can find it in your confirmation email."
+  },
+  {
+    "input": "Can I get an update on my delivery?",
+    "response": "To check your order status, please provide your order number. You can find it in your confirmation email."
+  },
+  {
+    "input": "How do I return an item?",
+    "response": "You can initiate a return within 30 days of purchase. Please visit our returns page on the website to start the process."
+  },
+  {
+    "input": "What's your return policy?",
+    "response": "You can initiate a return within 30 days of purchase. Please visit our returns page on the website to start the process."
+  },
+  {
+    "input": "I need to exchange a product.",
+    "response": "You can initiate a return within 30 days of purchase. Please visit our returns page on the website to start the process."
+  },
+  {
+    "input": "My product is broken.",
+    "response": "We apologize for the inconvenience. Please describe the issue in detail, and we will connect you with a support agent to process a replacement or refund."
+  },
+  {
+    "input": "The item I received is damaged.",
+    "response": "We apologize for the inconvenience. Please describe the issue in detail, and we will connect you with a support agent to process a replacement or refund."
+  },
+  {
+    "input": "The website is not working.",
+    "response": "I'm sorry you're experiencing technical difficulties. Please clear your browser cache and cookies, or try a different browser. If the problem persists, let me know."
+  },
+  {
+    "input": "I can't log into my account.",
+    "response": "I'm sorry you're having trouble logging in. Have you tried resetting your password? If that doesn't work, please contact our support team."
+  },
+  {
+    "input": "How do I reset my password?",
+    "response": "You can reset your password by clicking the 'Forgot Password' link on the login page and following the instructions sent to your email."
+  },
+  {
+    "input": "What payment methods do you accept?",
+    "response": "We accept major credit cards (Visa, Mastercard, Amex), PayPal, and Apple Pay."
+  },
+  {
+    "input": "Do you offer free shipping?",
+    "response": "We offer free standard shipping on all orders over $50."
+  },
+  {
+    "input": "Can I change my shipping address?",
+    "response": "We can change the shipping address only if the order has not been shipped yet. Please provide your order number and the new address."
+  },
+  {
+    "input": "How do I contact a human agent?",
+    "response": "I can connect you to a live support agent now. Please provide your name and a brief description of your issue."
+  },
+  {
+    "input": "I need to talk to someone.",
+    "response": "I can connect you to a live support agent now. Please provide your name and a brief description of your issue."
+  },
+  {
+    "input": "What are your business hours?",
+    "response": "Our customer support team is available from Monday to Friday, 9:00 AM to 5:00 PM EST."
+  },
+  {
+    "input": "Do you have a phone number?",
+    "response": "You can reach our support team at 1-800-123-4567 during business hours."
+  }
+]
